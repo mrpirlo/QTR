@@ -1,0 +1,23 @@
+{
+ "name": "V60 — Liquid Motion",
+ "fps": 60, "width": 1080, "height": 1920,
+ "bpm": 100, "beatsPerBar": 4, "beatOffset": 0,
+ "palette": { "bg": "#150E0A", "ink": "#F6EDE3", "acc": "#E3A15C", "clay": "#A9592A", "hi": "#F6CF96", "mut": "#9C8676", "water": "#86BFD6", "deep": "#2A1A11" },
+ "fonts": { "display": "Cairo", "body": "IBM Plex Sans Arabic", "num": "Inter" },
+ "post": { "grain": 0.045, "vignette": 0.3 },
+ "timing": { "keepOriginal": true, "snap": "none", "leadIn": 0.3, "gap": 0, "startPad": 0.15, "tail": 0.9 },
+ "music": { "key": "D", "scale": "minor", "progression": [0, 5, 3, 4], "level": -8, "duck": -4, "top": { "hat": 15, "pluck": 3 } },
+ "sections": [ { "name": "intro", "at": 0 }, { "name": "build", "at": "scene:s2" }, { "name": "drop", "at": "scene:s4" }, { "name": "break", "at": "scene:s8" }, { "name": "drop", "at": "scene:s9" }, { "name": "outro", "at": "scene:s10" } ],
+ "scenes": [
+  { "id": "s1", "file": "scenes/s1_hook.js", "lines": ["l1", "l2"] },
+  { "id": "s2", "file": "scenes/s2_ratio.js", "lines": ["l3"] },
+  { "id": "s3", "file": "scenes/s3_temp.js", "lines": ["l4"] },
+  { "id": "s4", "file": "scenes/s4_bloom.js", "lines": ["l5"] },
+  { "id": "s5", "file": "scenes/s5_pours.js", "lines": ["l6"] },
+  { "id": "s6", "file": "scenes/s6_spiral.js", "lines": ["l7"] },
+  { "id": "s7", "file": "scenes/s7_speed.js", "lines": ["l8"] },
+  { "id": "s8", "file": "scenes/s8_roast.js", "lines": ["l9"] },
+  { "id": "s9", "file": "scenes/s9_origins.js", "lines": ["l10", "l11", "l12"] },
+  { "id": "s10", "file": "scenes/s10_outro.js", "lines": ["l13"] }
+ ]
+}

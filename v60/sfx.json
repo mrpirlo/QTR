@@ -1,0 +1,21 @@
+[
+  { "type": "riser", "at": "scene:s2", "dur": 0.8, "gain": 0.35 },
+  { "type": "swoosh-pass", "at": "scene:s2", "gain": 0.5 },
+  { "type": "impact", "at": "word:l3:-1", "gain": 0.55 },
+  { "type": "swoosh-pass", "at": "scene:s3", "gain": 0.45 },
+  { "type": "tick", "at": "word:l4:7", "gain": 0.35 },
+  { "type": "swoosh-pass", "at": "scene:s4", "gain": 0.45 },
+  { "type": "shimmer", "at": "word:l5:2", "gain": 0.3 },
+  { "type": "swoosh-pass", "at": "scene:s5", "gain": 0.45 },
+  { "type": "impact", "at": "word:l6:1", "gain": 0.45 },
+  { "type": "swoosh-pass", "at": "scene:s6", "gain": 0.45 },
+  { "type": "tick", "at": "word:l7:-1", "gain": 0.4 },
+  { "type": "swoosh-pass", "at": "scene:s7", "gain": 0.45 },
+  { "type": "impact", "at": "word:l8:2", "gain": 0.45 },
+  { "type": "swoosh-pass", "at": "scene:s8", "gain": 0.45 },
+  { "type": "swoosh-pass", "at": "scene:s9", "gain": 0.45 },
+  { "type": "tick", "at": "line:l11", "gain": 0.3 },
+  { "type": "tick", "at": "line:l12", "gain": 0.3 },
+  { "type": "swoosh-pass", "at": "scene:s10", "gain": 0.45 },
+  { "type": "shimmer", "at": "word:l13:0", "gain": 0.35 }
+]
